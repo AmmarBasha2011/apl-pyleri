@@ -1,20 +1,20 @@
 {
-  "name": "pyleri",
-  "package": "pyleri",
-  "version": "1.0.0",
-  "title": "مكتبة pyleri — مكتبة pyleri للغة APL للغة APL",
-  "description": "مكتبة pyleri للغة APL. كلمات عربية للغة APL تلف حزمة pyleri.",
-  "entry": "pyleri_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyleri"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyleri"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyleri"
+ "name": "pyleri",
+ "package": "pyleri",
+ "version": "1.0.0",
+ "title": "مكتبة pyleri للغة APL",
+ "description": "مكتبة pyleri للغة APL. كلمات عربية للغة APL تلف حزمة pyleri.",
+ "entry": "pyleri_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyleri"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyleri"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyleri"
 }
