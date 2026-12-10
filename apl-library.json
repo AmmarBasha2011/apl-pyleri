@@ -3,7 +3,7 @@
  "package": "pyleri",
  "version": "1.0.0",
  "title": "مكتبة pyleri للغة APL",
- "description": "مكتبة pyleri للغة APL. كلمات عربية للغة APL تلف حزمة pyleri.",
+ "description": "بناء محلّلات نحوية يسارية بأسماء عربية: القواعد والاختيار والتتابع.",
  "entry": "pyleri_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
